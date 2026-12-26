@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" width="760" height="290">
+<rect width="760" height="290" fill="#ffffff"/>
+<defs>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+  </marker>
+</defs>
+<line x1="380" y1="16" x2="380" y2="274" stroke="#cbd5e0" stroke-width="1" stroke-dasharray="4,4"/>
+<text x="190" y="24" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1a202c">A. First-Machine Dominant (min a ≥ max b)</text>
+<text x="190" y="40" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.2" fill="#4a5568">Near-extremal shape: two large jobs (A and ≈2A) before tiny last job B</text>
+<rect x="42" y="62" width="22" height="150" fill="#f1f5f9"/>
+<rect x="64" y="62" width="124" height="150" fill="#fee2e2" opacity="0.55"/>
+<rect x="188" y="62" width="124" height="150" fill="#dbeafe" opacity="0.55"/>
+<line x1="42" y1="212" x2="362" y2="212" stroke="#1a202c" stroke-width="1.2"/>
+<line x1="42" y1="212" x2="42" y2="56" stroke="#1a202c" stroke-width="1.2"/>
+<path d="M 42 82 L 64 82 L 64 148 L 188 148 L 188 180 L 312 180 L 312 212" fill="none" stroke="#1a202c" stroke-width="2.2"/>
+<line x1="64" y1="62" x2="64" y2="212" stroke="#4a5568" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="64" y="227" text-anchor="middle" font-family="STIX Two Text, Georgia, serif" font-size="10.8" font-style="italic" fill="#1a202c">B</text>
+<line x1="188" y1="62" x2="188" y2="212" stroke="#4a5568" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="188" y="227" text-anchor="middle" font-family="STIX Two Text, Georgia, serif" font-size="10.8" font-style="italic" fill="#1a202c">A</text>
+<line x1="312" y1="62" x2="312" y2="212" stroke="#4a5568" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="312" y="227" text-anchor="middle" font-family="STIX Two Text, Georgia, serif" font-size="10.8" font-style="italic" fill="#1a202c">a<tspan dy="3" font-size="7.8" font-style="normal">max</tspan><tspan dy="-3"> ≈ 2A</tspan></text>
+<text x="42" y="227" text-anchor="middle" font-family="STIX Two Text, Georgia, serif" font-size="10.8" fill="#1a202c">0</text>
+<text x="364" y="216" text-anchor="start" font-family="STIX Two Text, Georgia, serif" font-size="10.8" font-style="italic" fill="#1a202c">u</text>
+<line x1="38" y1="180" x2="42" y2="180" stroke="#1a202c" stroke-width="1"/>
+<text x="34" y="183.5" text-anchor="end" font-family="STIX Two Text, Georgia, serif" font-size="10.5" fill="#1a202c">1</text>
+<line x1="38" y1="148" x2="42" y2="148" stroke="#1a202c" stroke-width="1"/>
+<text x="34" y="151.5" text-anchor="end" font-family="STIX Two Text, Georgia, serif" font-size="10.5" fill="#1a202c">2</text>
+<line x1="38" y1="82" x2="42" y2="82" stroke="#1a202c" stroke-width="1"/>
+<text x="34" y="85.5" text-anchor="end" font-family="STIX Two Text, Georgia, serif" font-size="10.5" fill="#1a202c">n</text>
+<text x="15" y="136" text-anchor="middle" transform="rotate(-90 15 136)" font-family="STIX Two Text, Georgia, serif" font-size="11" font-style="italic" fill="#1a202c">r(u)</text>
+<text x="126" y="82" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#b91c1c">Gap band (B, A]</text>
+<text x="126" y="96" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.2" fill="#b91c1c">r(u) = 2: weight 5 vs 3</text>
+<text x="126" y="110" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.2" fill="#b91c1c">excess = +r(u) = +2</text>
+<text x="250" y="82" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#1d4ed8">Barrier band (A, ∞)</text>
+<text x="250" y="96" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.2" fill="#1d4ed8">r(u) = 1: weight 2 in both</text>
+<text x="250" y="110" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.2" fill="#1d4ed8">local min ⇒ width ≥ A − B</text>
+<rect x="34" y="236" width="322" height="42" rx="4" fill="#f8fafc" stroke="#cbd5e0" stroke-width="0.9"/>
+<text x="195" y="252" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#1a202c">Barrier job itself costs ≥ 2(A − B) inside F*</text>
+<text x="195" y="268" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="#4a5568">F / F* ≈ (5 + 2) / (3 + 2) = 7/5   (constant for all n)</text>
+<text x="570" y="24" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1a202c">B. Second-Machine Dominant (min b ≥ max a)</text>
+<text x="570" y="40" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.2" fill="#4a5568">Near-extremal shape: n − 2 tiny jobs block B* from displacing B₁ ≈ (n−1)B*</text>
+<rect x="422" y="62" width="66" height="150" fill="#dbeafe" opacity="0.55"/>
+<rect x="488" y="62" width="198" height="150" fill="#fee2e2" opacity="0.55"/>
+<line x1="422" y1="212" x2="736" y2="212" stroke="#1a202c" stroke-width="1.2"/>
+<line x1="422" y1="212" x2="422" y2="56" stroke="#1a202c" stroke-width="1.2"/>
+<path d="M 422 82 L 432 82 L 432 148 L 488 148 L 488 180 L 686 180 L 686 212" fill="none" stroke="#1a202c" stroke-width="2.2"/>
+<line x1="488" y1="62" x2="488" y2="212" stroke="#4a5568" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="488" y="227" text-anchor="middle" font-family="STIX Two Text, Georgia, serif" font-size="10.8" font-style="italic" fill="#1a202c">B*</text>
+<line x1="686" y1="62" x2="686" y2="212" stroke="#4a5568" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="686" y="227" text-anchor="middle" font-family="STIX Two Text, Georgia, serif" font-size="10.8" font-style="italic" fill="#1a202c">B<tspan dy="3" font-size="7.8" font-style="normal">1</tspan><tspan dy="-3"> ≈ (n−1)B*</tspan></text>
+<text x="422" y="227" text-anchor="middle" font-family="STIX Two Text, Georgia, serif" font-size="10.8" fill="#1a202c">0</text>
+<text x="740" y="216" text-anchor="start" font-family="STIX Two Text, Georgia, serif" font-size="10.8" font-style="italic" fill="#1a202c">u</text>
+<line x1="418" y1="180" x2="422" y2="180" stroke="#1a202c" stroke-width="1"/>
+<text x="414" y="183.5" text-anchor="end" font-family="STIX Two Text, Georgia, serif" font-size="10.5" fill="#1a202c">1</text>
+<line x1="418" y1="148" x2="422" y2="148" stroke="#1a202c" stroke-width="1"/>
+<text x="414" y="151.5" text-anchor="end" font-family="STIX Two Text, Georgia, serif" font-size="10.5" fill="#1a202c">2</text>
+<line x1="418" y1="82" x2="422" y2="82" stroke="#1a202c" stroke-width="1"/>
+<text x="414" y="85.5" text-anchor="end" font-family="STIX Two Text, Georgia, serif" font-size="10.5" fill="#1a202c">n</text>
+<text x="395" y="136" text-anchor="middle" transform="rotate(-90 395 136)" font-family="STIX Two Text, Georgia, serif" font-size="11" font-style="italic" fill="#1a202c">r(u)</text>
+<text x="455" y="82" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#1d4ed8">Barrier</text>
+<text x="455" y="96" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.8" fill="#1d4ed8">(0, B*]</text>
+<text x="455" y="110" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.8" fill="#1d4ed8">n − r = n−2</text>
+<text x="455" y="123" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.8" fill="#1d4ed8">cost n+1</text>
+<text x="587" y="82" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#b91c1c">Gap band (B*, B₁]  (width up to (n − 2)B*)</text>
+<text x="587" y="97" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.2" fill="#b91c1c">r(u) = 1: weight n in π vs weight 1 in π*</text>
+<text x="587" y="112" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.2" fill="#b91c1c">excess = +(n − 1) per unit, paid only 1 in F*</text>
+<rect x="414" y="236" width="322" height="42" rx="4" fill="#f8fafc" stroke="#cbd5e0" stroke-width="0.9"/>
+<text x="575" y="252" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#1a202c">n − 2 tiny barrier jobs cost ≈ 0 inside F*</text>
+<text x="575" y="268" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="#4a5568">F / F* → (n² − n + 1) / (2n − 1) ~ n/2   (unbounded)</text>
+</svg>
