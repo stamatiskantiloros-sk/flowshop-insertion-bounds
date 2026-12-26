@@ -1,6 +1,6 @@
 # Tight Worst-Case Bounds for Makespan-Preserving Insertion Search in Two-Machine Flow Shops
 
-Self-contained analytical proofs, peer-reviewable PDF manuscript, vector figures, and zero-dependency exact-arithmetic verification suite for makespan-preserving single-insertion local search on the bicriteria two-machine permutation flow-shop problem $F2 \mid\mid \operatorname{Lex}(C_{\max}, \sum C_j)$ (minimize makespan $M$ first, then total machine-2 completion time $F$).
+Self-contained analytical proofs, peer-reviewable PDF manuscript, vector figures, and zero-dependency exact-arithmetic verification suite for makespan-preserving single-insertion local search on the bicriteria two-machine permutation flow-shop problem $F2 \mid\mid \mathrm{Lex}(C_{\max}, \sum C_j)$ (minimize makespan $M$ first, then total machine-2 completion time $F$).
 
 ## Summary of Main Results
 
@@ -8,8 +8,8 @@ Self-contained analytical proofs, peer-reviewable PDF manuscript, vector figures
 |---|---|---|---|
 | **First-machine dominant** ($\min_j a_j \ge \max_j b_j$), $n \le 2$ | Exact ($F/F^\star = 1$) | Exact ($\le 1$ move) | Exact ($\le 1$ move) |
 | **First-machine dominant**, $n = 3$ | Tight strict bound $F/F^\star < 7/5$, $(F - F^\star)/F < 2/7$ | **Exact** ($\le 2$ moves) | **Exact** ($\le 2$ moves) |
-| **First-machine dominant**, $n \ge 4$ | Tight strict bound **$F/F^\star < 7/5$** (supremum $7/5$, never attained) | Tight strict bound **$F/F^\star < 7/5$** (approached in 1 move for all $n \ge 4$) | **Can stop before a local minimum** ($n=8$ in 9 moves; $n=15$, $|E|=1$ in 16 moves) |
-| **Second-machine dominant** ($\min_j b_j \ge \max_j a_j$), $n \ge 2$ | Tight strict bound **$F/F^\star < \frac{n^2 - n + 1}{2n - 1} \sim \frac{n}{2}$** ($7/5$ fails $n \ge 4$) | **$7/5$ fails $n \ge 6$** (2-move family $\to \frac{2n-3}{n} \to 2$; witness $1355/939 \approx 1.443$); proved **$F/F^\star < 3$** when $|E_1|=2$ | **$7/5$ fails $n \ge 6$** |
+| **First-machine dominant**, $n \ge 4$ | Tight strict bound **$F/F^\star < 7/5$** (supremum $7/5$, never attained) | Tight strict bound **$F/F^\star < 7/5$** (approached in 1 move for all $n \ge 4$) | **Can stop before a local minimum** ($n=8$ in 9 moves; $n=15$, $\lvert E \rvert = 1$ in 16 moves) |
+| **Second-machine dominant** ($\min_j b_j \ge \max_j a_j$), $n \ge 2$ | Tight strict bound **$F/F^\star < \frac{n^2 - n + 1}{2n - 1} \sim \frac{n}{2}$** ($7/5$ fails $n \ge 4$) | **$7/5$ fails $n \ge 6$** (2-move family $\to \frac{2n-3}{n} \to 2$; witness $1355/939 \approx 1.443$); proved **$F/F^\star < 3$** when $\lvert E_1 \rvert = 2$ | **$7/5$ fails $n \ge 6$** |
 | **Unrestricted** ($a_j, b_j > 0$), $n \le 3$ | Can approach $7/5$ at $n=3$ | **Exact for all $n \le 3$** (any valid Johnson tie-break, $\le 2$ moves) | **Exact for all $n \le 3$** ($\le 2$ moves) |
 | **Unrestricted**, $n \ge 4$ | Unbounded ($\sup F/F^\star \ge \frac{n^2 - n + 1}{2n - 1}$) | **$7/5$ fails $n \ge 6$** ($\sup \ge 2$) | **$7/5$ fails $n \ge 6$** |
 
