@@ -745,6 +745,51 @@ The verifier computes every schedule cost by two independent exact recurrences (
   caption: [Summary of exact-arithmetic checks executed by `verify_bounds.py` (`ALL VERIFICATION CHECKS PASSED`).],
 )
 
+== Machine-Checked Lean 4 Formalization
+
+In addition to the exact-arithmetic Python verifier, the repository includes a self-contained, zero-dependency **Lean 4** (`v4.20.0`, no Mathlib) formalization in `lean/` that machine-checks the core analytical theorems over an arbitrary linearly ordered commutative ring `R` (covering $RR$, $QQ$, $ZZ$, and every ordered field) and verifies the concrete witnesses by pure kernel reduction (`rfl` / `decide`). Build and audit locally via:
+#block(
+  width: 100%,
+  inset: (x: 9pt, y: 5.5pt),
+  fill: tint,
+  stroke: 0.4pt + border,
+  radius: 3pt,
+)[`cd lean && lake build && lake env lean VerifyAxioms.lean`]
+All modules compile with zero errors, zero warnings, zero `sorry`s, zero custom axioms, and zero `native_decide`:
+
+#figure(
+  table(
+    columns: (1.20fr, 1.85fr, 1.50fr, 0.95fr),
+    align: (left, left, left, left),
+    [Paper Result], [Lean 4 Theorem(s)], [Module], [Kernel Axioms],
+    [Theorem 1 (FMD)],
+    [`theorem1_fmd_bound`, `theorem1_fmd_strict` ($5 F < 7 F^*$ for all $n >= 1$)],
+    [`FlowshopBounds/FMD.lean`],
+    [Standard 3],
+    [Theorem 2 (Prop. 2)],
+    [`theorem2_exact_gap`, `theorem2_exit_offset`, `theorem2_transition_barrier`, `theorem2_3214_localMin`],
+    [`FlowshopBounds/Prop2.lean`],
+    [Standard 3],
+    [Theorem 3 ($n$-cap)],
+    [`witness8_*` ($9$ moves), `witness15_*` ($|E| = 1$, $16$ moves)],
+    [`FlowshopBounds/CapWitness.lean`],
+    [None ($0$)],
+    [Theorem 4A (RMD)],
+    [`theorem4A_rmd_bound` ($n >= 2$), `theorem4A_rmd_strict` ($n >= 3$)],
+    [`FlowshopBounds/RMD.lean`],
+    [Standard 3],
+    [Theorem 4B (RMD $n = 6$)],
+    [`rmd6_is_rmd`, `rmd6_johnson_2_moves_trap`, `rmd6_opt_score`, `rmd6_refutes_seven_fifths`],
+    [`FlowshopBounds/CapWitness.lean`],
+    [None ($0$)],
+    [Theorem 5 ($n = 3$)],
+    [`theorem5_general_n3_exact` (all four cases `UUU`, `VVV`, `UUV`, `UVV`)],
+    [`FlowshopBounds/GeneralN3.lean`],
+    [Standard 3],
+  ),
+  caption: [Machine-checked Lean 4 formalization (`Standard 3` denotes Lean's standard axioms `propext`, `Classical.choice`, `Quot.sound`; `None (0)` denotes pure kernel reduction). Note that formalization surfaced the exact boundary distinction in Theorem 4A: at $n = 2$, $(n^2 - n + 1) slash (2 n - 1) = 1$ holds with equality, while strict inequality holds for all $n >= 3$.],
+)
+
 == Open Problems
 
 1. *Worst-case ratio and step complexity of $n$-capped FMD descent.* Theorem 3 proves that $n$-capped Johnson best-insertion in FMD can halt strictly before reaching a local minimum, even when $|E| = 1$. Does $F(pi^((n))) slash F^* < 7 slash 5$ still hold for every $n$-capped FMD trajectory, or can an adversarial trajectory remain above $7 slash 5$ after $n$ accepted moves? More generally, what is the asymptotic growth of the worst-case number of accepted moves $T_max (n)$ for best-improvement single insertion in FMD (and in pure weighted sorting of $sum (n - k + 1) a_(pi_k)$)?
