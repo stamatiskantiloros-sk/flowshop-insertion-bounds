@@ -1,0 +1,6 @@
+name = "flowshop_bounds"
+version = "0.1.0"
+defaultTargets = ["FlowshopBounds"]
+
+[[lean_lib]]
+name = "FlowshopBounds"
