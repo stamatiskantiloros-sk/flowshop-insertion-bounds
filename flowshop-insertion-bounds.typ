@@ -747,7 +747,7 @@ The verifier computes every schedule cost by two independent exact recurrences (
 
 == Machine-Checked Lean 4 Formalization
 
-In addition to the exact-arithmetic Python verifier, the repository includes a self-contained, zero-dependency **Lean 4** (`v4.20.0`, no Mathlib) formalization in `lean/` that machine-checks the core analytical theorems over an arbitrary linearly ordered commutative ring `R` (covering $RR$, $QQ$, $ZZ$, and every ordered field) and verifies the concrete witnesses by pure kernel reduction (`rfl` / `decide`). Build and audit locally via:
+In addition to the exact-arithmetic Python verifier, the repository includes a self-contained, zero-dependency *Lean 4* (`v4.20.0`, no Mathlib) formalization in `lean/` that machine-checks the core analytical theorems over an arbitrary linearly ordered commutative ring `R` (covering $RR$, $QQ$, $ZZ$, and every ordered field) and verifies the concrete witnesses by pure kernel reduction (`rfl` / `decide`). Build and audit locally via:
 #block(
   width: 100%,
   inset: (x: 9pt, y: 5.5pt),
